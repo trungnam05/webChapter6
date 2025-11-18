@@ -1,0 +1,5 @@
+com\mycompany\webproject5\resources\JakartaEE8Resource.class
+murach\business\User.class
+murach\survey\SurveyServlet.class
+com\mycompany\webproject5\JakartaRestConfiguration.class
+murach\email\EmailListServlet.class

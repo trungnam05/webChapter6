@@ -1,0 +1,124 @@
+/* Body và Font chung */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Phông chữ có vẻ là Arial hoặc tương tự */
+    margin: 20px auto; /* Tạo lề và căn giữa trang */
+    max-width: 800px; /* Giới hạn chiều rộng tối đa của trang */
+    background-color: #f0f0f0; /* Màu nền nhẹ của trang */
+}
+
+/* Header */
+header {
+    margin-bottom: 20px; /* Khoảng cách dưới header */
+}
+
+#murachLogo {
+    width: 100px; /* Điều chỉnh kích thước logo theo ảnh mẫu */
+    height: auto;
+    display: block; /* Để logo chiếm một dòng riêng */
+    margin-bottom: 10px; /* Khoảng cách dưới logo */
+}
+
+header h1 {
+    color: #006666; /* Màu xanh lá/teal cho tiêu đề "Survey" */
+    font-size: 2.2em; /* Kích thước chữ lớn hơn cho tiêu đề chính */
+    margin-top: 0; /* Bỏ lề trên mặc định của h1 */
+}
+
+header p {
+    margin-bottom: 30px; /* Khoảng cách dưới đoạn giới thiệu */
+}
+
+/* Main content - các phần tử input và label */
+main {
+    background-color: #ffffff; /* Nền trắng cho phần nội dung chính */
+    padding: 30px; /* Đệm bên trong phần nội dung chính */
+    border-radius: 8px; /* Bo tròn góc */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Tạo bóng đổ nhẹ */
+}
+
+.section-title { /* Áp dụng cho các <h2> "Your information", "How did you hear..." */
+    color: #006666; /* Màu xanh lá/teal cho các tiêu đề phụ */
+    font-size: 1.4em; /* Kích thước chữ cho tiêu đề phụ */
+    margin-top: 25px; /* Khoảng cách trên */
+    margin-bottom: 15px; /* Khoảng cách dưới */
+}
+
+/* Label và Input Text */
+label {
+    display: inline-block; /* Để label có thể có chiều rộng */
+    width: 150px; /* Đặt chiều rộng cho label để căn chỉnh */
+    margin-bottom: 10px; /* Khoảng cách dưới mỗi label/input */
+    font-weight: bold; /* Chữ in đậm */
+    vertical-align: top; /* Căn chỉnh với input ở trên cùng */
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 250px; /* Chiều rộng cho các ô nhập liệu và select box */
+    padding: 8px 10px; /* Đệm bên trong */
+    border: 1px solid #ccc; /* Viền màu xám nhẹ */
+    border-radius: 4px; /* Bo tròn góc */
+    margin-bottom: 10px; /* Khoảng cách dưới */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng tổng chiều rộng */
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+    margin-right: 5px; /* Khoảng cách giữa radio và label */
+    vertical-align: middle; /* Căn giữa với text */
+}
+
+input[type="radio"] + label { /* CSS cho label đứng ngay sau radio */
+    width: auto; /* Bỏ giới hạn chiều rộng của label cho radio */
+    font-weight: normal; /* Không in đậm label của radio */
+    margin-right: 15px; /* Khoảng cách giữa các nhóm radio */
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+input[type="checkbox"] + label {
+    width: auto;
+    font-weight: normal;
+}
+
+/* Nút Submit */
+input[type="submit"] {
+    background-color: #006666; /* Màu nền xanh lá/teal */
+    color: white; /* Chữ trắng */
+    padding: 10px 20px; /* Đệm bên trong nút */
+    border: none; /* Bỏ viền */
+    border-radius: 5px; /* Bo tròn góc */
+    cursor: pointer; /* Thay đổi con trỏ khi rê chuột */
+    font-size: 1em;
+    margin-top: 20px; /* Khoảng cách trên */
+}
+
+input[type="submit"]:hover {
+    background-color: #004d4d; /* Thay đổi màu khi rê chuột qua */
+}
+
+/* Các đoạn văn bản khác */
+p {
+    line-height: 1.6; /* Tăng chiều cao dòng cho dễ đọc */
+    margin-bottom: 15px; /* Khoảng cách dưới mỗi đoạn */
+}
+
+p:has(input[type="radio"]), /* CSS cho đoạn p chứa radio buttons */
+p:has(input[type="checkbox"]) {
+    margin-bottom: 20px;
+}
+
+/* Điều chỉnh lại cho select box đứng độc lập */
+select {
+    display: inline-block; /* Đảm bảo select box chiếm chiều rộng của nó */
+    margin-top: 5px; /* Khoảng cách với dòng "Please contact me by:" */
+}
+img {
+    width : 200px;
+}
